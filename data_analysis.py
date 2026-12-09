@@ -44,6 +44,8 @@ class PhishingDataAnalyzer:
             elif value == -1:
                 results["Phishing"] = count
 
+        results["Total Websites"] = sum(results.values())
+        
         return results
 
     
